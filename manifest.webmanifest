@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "非凡味 · 酱汁选菜",
+  "short_name": "酱汁选菜",
+  "description": "按酱汁查菜谱、食材配比和做法。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f1ea",
+  "theme_color": "#c2410c",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
